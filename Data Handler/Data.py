@@ -9,6 +9,8 @@ import time
 import logging
 import random
 
+import utils.transport
+import utils.session
 # === Phase 1: Mission Boot ===
 logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
